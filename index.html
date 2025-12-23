@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rise Up Education Consultancy Pvt. Ltd. - Your Future Starts Here</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+               
+                <h1>RISE <span>UP</span></h1>
+                <p>EDUCATION CONSULTANCY PVT.LTD.</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#study-abroad">Study Abroad</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#universities">Universities</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Video Background -->
+    <section class="hero" id="home">
+        <div class="video-background">
+            <video autoplay muted loop>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h2>Your Future Starts Here</h2>
+            <p>Rise Up Education Consultancy is your trusted partner in achieving international education goals. With over a decade of experience, we've helped thousands of students realize their dreams of studying abroad.</p>
+            <a href="#study-abroad" class="cta-button">Explore Study Destinations</a>
+        </div>
+    </section>
+
+    <!-- Study Abroad Section -->
+    <section class="section study-abroad" id="study-abroad">
+        <div class="container">
+            <div class="section-title">
+                <h2>Study Abroad</h2>
+                <p>Choose from our wide range of study destinations and get detailed information about the application process for each country.</p>
+            </div>
+            
+            <div class="countries-grid">
+                <!-- Country cards will be dynamically loaded via JavaScript -->
+            </div>
+            
+            <div class="country-details-container">
+                <!-- Country details will be dynamically loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>We provide comprehensive test preparation services to help you achieve your desired scores.</p>
+            </div>
+            
+            <div class="services-megamenu">
+                <button class="service-btn active" data-service="ielts">IELTS Preparation</button>
+                <button class="service-btn" data-service="pte">PTE Preparation</button>
+                <button class="service-btn" data-service="toefl">TOEFL Preparation</button>
+                <button class="service-btn" data-service="sat">SAT Preparation</button>
+            </div>
+            
+            <div class="service-details-container">
+                <!-- Service details will be dynamically loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Student Testimonials</h2>
+                <p>Hear from our successful students who have achieved their dreams of studying abroad with our guidance.</p>
+            </div>
+            
+            <div class="testimonial-tabs">
+                <button class="testimonial-tab active" data-testimonial="photo">Photo Testimonials</button>
+                <button class="testimonial-tab" data-testimonial="video">Video Testimonials</button>
+                <button class="testimonial-tab" data-testimonial="written">Written Testimonials</button>
+            </div>
+            
+            <div class="testimonial-content-container">
+                <!-- Testimonial content will be dynamically loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Universities Section -->
+    <section class="section universities" id="universities">
+        <div class="container">
+            <div class="section-title">
+                <h2>Partner Universities</h2>
+                <p>We have partnerships with top universities across the globe to provide our students with the best opportunities.</p>
+            </div>
+            
+            <div class="countries-list">
+                <!-- Country list for universities will be dynamically loaded via JavaScript -->
+            </div>
+            
+            <div class="universities-container">
+                <!-- Universities will be dynamically loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with our expert counselors for personalized guidance on your study abroad journey.</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Damak-6,goldengate</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>9709841863</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>riseupedunpl@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h3>Send us a Message</h3>
+                    <form id="contact-form" action="https://script.google.com/macros/s/AKfycbzOUuA27gQG7xrknZkBmFV-c968DQNQjtlnYqZnPZBTyFZCvuo7-voE_BeeNwlv9zu8/exec" method="POST">
+                        <div class="form-group">
+                            <label for="contact-name">Full Name</label>
+                            <input type="text" id="contact-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Rise Up Education</h4>
+                    <p>Your trusted partner in international education for over a decade. We help students achieve their dreams of studying abroad.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#study-abroad">Study Abroad</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Study Destinations</h4>
+                    <ul>
+                        <li><a href="#study-abroad" class="country-link" data-country="usa">USA</a></li>
+                        <li><a href="#study-abroad" class="country-link" data-country="uk">United Kingdom</a></li>
+                        <li><a href="#study-abroad" class="country-link" data-country="canada">Canada</a></li>
+                        <li><a href="#study-abroad" class="country-link" data-country="australia">Australia</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i>Damak-6,goldengate,Thanarod,jhapa</li>
+
+            
+                        <li><i class="fas fa-phone"></i> 9709841863</li>
+                        <li><i class="fas fa-envelope"></i> info@riseupedu.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Rise Up Education Consultancy Pvt. Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
